@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use Cosyn in your research, please cite the specific software release you used."
+title: "Cosyn: A Hybrid Neural-Combinatorial Framework for Bidirectional Multi-Objective Codon Engineering"
+type: software
+authors:
+  - family-names: Guo
+    given-names: Hao
+    orcid: https://orcid.org/0009-0005-0491-4074
+  - family-names: Liu
+    given-names: Ruixue
+    orcid: https://orcid.org/0000-0001-6041-326X
+  - family-names: Liu
+    given-names: Yunpeng
+    orcid: https://orcid.org/0009-0003-0631-1731
+  - family-names: Hou
+    given-names: Lin
+  - family-names: Yin
+    given-names: Bin
+  - family-names: Peng
+    given-names: Xiaozhong
+    orcid: https://orcid.org/0000-0002-9592-9554
+version: "1"
+date-released: 2026-08-30
+doi: 10.5281/zenodo.22167984
+url: https://doi.org/10.5281/zenodo.22167984
+repository-code: https://github.com/GuoHao150/Cosyn
+license: Apache-2.0
