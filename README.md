@@ -770,3 +770,24 @@ You may use, modify, and distribute this software freely for academic, research,
 
 See the [`LICENSE`](LICENSE) file for the full license text.
 
+## Citation
+
+If you use Cosyn in your research, please cite the specific software release you used. For the release archived on Zenodo as **v1**, please use:
+
+> Guo, H., Liu, R., Liu, Y., Hou, L., Yin, B., & Peng, X. (2026). *Cosyn: A Hybrid Neural-Combinatorial Framework for Bidirectional Multi-Objective Codon Engineering* (v1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22167984
+
+To refer to the latest archived release or to all versions collectively, use the concept DOI: https://doi.org/10.5281/zenodo.22167983.
+
+```bibtex
+@software{Guo_Cosyn_2026,
+  author    = {Guo, Hao and Liu, Ruixue and Liu, Yunpeng and Hou, Lin and Yin, Bin and Peng, Xiaozhong},
+  title     = {Cosyn: A Hybrid Neural-Combinatorial Framework for Bidirectional Multi-Objective Codon Engineering},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1},
+  doi       = {10.5281/zenodo.22167984},
+  url       = {https://doi.org/10.5281/zenodo.22167984},
+  license   = {Apache-2.0}
+}
+```
+
